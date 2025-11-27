@@ -1,0 +1,25 @@
+{
+  "name": "newsfeed-backend",
+  "version": "1.0.0",
+  "description": "News aggregator backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "cd frontend && npm install && npm run build",
+    "postinstall": "npm run build"
+  },
+  "keywords": ["news", "aggregator", "rss"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "rss-parser": "^3.13.0",
+    "cors": "^2.8.5",
+    "node-cron": "^3.0.3",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1"
+  }
+}
+

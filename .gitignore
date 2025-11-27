@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+news.db
+news.db-journal
+news.json
+.env
+dist/
+*.log
+
